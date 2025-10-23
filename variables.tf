@@ -95,13 +95,6 @@ variable "resize_disk" {
   default     = true
 }
 
-# Lifecycle
-variable "create_before_destroy" {
-  description = "Create new droplet before deleteing the old one"
-  type        = bool
-  default     = false
-}
-
 # Variables del Firewall
 variable "inbound_rules" {
   description = "Inbound rules"

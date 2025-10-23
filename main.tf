@@ -21,10 +21,6 @@ resource "digitalocean_droplet" "main" {
   resize_disk       = var.resize_disk
   droplet_agent     = var.droplet_agent
   graceful_shutdown = var.graceful_shutdown
-
-  lifecycle {
-    create_before_destroy = var.create_before_destroy
-  }
 }
 
 resource "digitalocean_firewall" "main" {
